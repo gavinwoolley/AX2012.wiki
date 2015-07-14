@@ -7,11 +7,17 @@ Below is a summary of the Group Policies.
   **Name**                   **Description / Use**
   -------------------------- --------------------------------------------------------------
   AX Single Sign On          Enables Single Sign on to AX Application
+
   Drive Mappings             Maps Network Drive for Developer Use
+
   Server - Firewall          Configures Windows Firewall Rules
+
   AX Permissions             Defines Permissions and Rights for Users and Admins
+
   AX Remote App Deployment   Configures and Deploys AX Remote Application to UsersDesktop
+
   AX RDS LockDown            Configures LockDown On RDS Server
+
 
  
 
